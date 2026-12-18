@@ -18,6 +18,10 @@ League data.**
 
 ![HTML report preview](docs/report_preview.png)
 
+## Audit the analysis
+
+Start with the [SQL queries](queries.sql) and [query tests](tests/test_queries.py), then compare [calibration](calibration.py) with the [closing-line tests](tests/test_clv.py). When replaying historical data, keep the closing price as an evaluation reference. Using it as an earlier decision input would introduce look-ahead bias. Historical results do not predict future returns.
+
 ## Key findings
 Real numbers from the three seasons (details and caveats in [Results](#results-on-the-three-seasons)):
 - **Margins range from 0.56% to 6.51%.** Average closing margin: Betfair Exchange 0.56%, Pinnacle 2.96%, Bet365 5.51%, Ladbrokes 6.51%.
